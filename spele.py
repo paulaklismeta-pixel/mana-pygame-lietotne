@@ -17,8 +17,8 @@ ATRUMS = 5
 MERKIS = 10
 
 # Sarkanā zombija kustības ātrums (X un Y virzienā)
-zombija_atrums_x = 3
-zombija_atrums_y = 3
+zombija_atrums_x = 2
+zombija_atrums_y = 2
 
 
 # --- 2. PALĪGFUNKCIJAS DROŠAI POZĪCIJAI ---
